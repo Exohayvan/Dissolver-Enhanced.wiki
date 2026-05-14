@@ -13,5 +13,5 @@ _The plan is to support the full table._
 | 1.20.4 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20.3 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20.2 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.20.1 | ❌ Not Supported | 🚧 In Development | ❌ Not Supported | ❌ Not Supported |
+| 1.20.1 | ❌ Not Supported | 🟡 Mostly Stable | ❌ Not Supported | ❌ Not Supported |
 | 1.20 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
