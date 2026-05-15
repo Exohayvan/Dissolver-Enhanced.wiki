@@ -15,9 +15,9 @@ _The plan is to support the full table._
 | 1.21.5 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.4 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.3 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.2 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.1 | ✅ Supported | ❌ Not Supported | 🔨 Currently Building | 🧪 Experimenting |
-| 1.21 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.2 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.1 | ✅ Supported | ❌ Not Supported | ✅ Supported | 🧪 Experimenting |
+| 1.21 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20.6 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20.5 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20.4 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
