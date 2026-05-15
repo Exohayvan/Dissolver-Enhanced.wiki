@@ -1,4 +1,7 @@
 # Current supported versions
+
+## Minecraft
+
 _The plan is to support the full table._
 
 | Minecraft Version | Fabric | Forge | NeoForge | Quilt |
@@ -26,7 +29,16 @@ _The plan is to support the full table._
 | 1.20.1 | ❌ Not Supported | ✅ Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 
+## Hytale
 
-| Hytale Version | (Yes I plan to support this) |
-|------------------|--------|
-| | |
+| Hytale Version | Official Launcher |
+|----------------|-------------------|
+| TBD / Early Access | 🧪 Planned |
+
+## Stardew Valley
+
+| Stardew Valley Version | SMAPI |
+|------------------------|-------|
+| 1.6.15 | 🧪 Planned |
+| 1.6.14 | 🧪 Planned |
+| 1.6.x | 🧪 Planned |
