@@ -12,7 +12,7 @@ _The plan is to support the full table._
 | 1.21.8 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.7 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.6 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.5 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.5 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.4 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.3 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.2 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
@@ -26,6 +26,7 @@ _The plan is to support the full table._
 | 1.20.1 | ❌ Not Supported | ✅ Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 
-| Hytale Version |  |
+
+| Hytale Version | (Yes I plan to support this) |
 |------------------|--------|
 | | |
