@@ -9,12 +9,12 @@ _The plan is to support the full table._
 | 26.1.2 | ✅ Supported | 🧪 Planned Next | 🧪 Planned Next |  |
 | 26.1.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |  |
 | 26.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |  |
-| 1.21.11 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.10 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.9 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.8 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.7 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
-| 1.21.6 | 🧪 Experimenting | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.11 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.10 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.9 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.8 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.7 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
+| 1.21.6 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.5 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.4 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.21.3 | ✅ Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
