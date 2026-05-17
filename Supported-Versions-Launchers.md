@@ -5,10 +5,10 @@
 _The plan is to support the full table._
 
 | Minecraft Version | Fabric | Forge | NeoForge | Quilt |
-|------------------|--------|--------|-----------|--------|
-| 26.1.2 | ✅ Supported | 🧪 Planned Next | 🧪 Planned Next |  |
-| 26.1.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |  |
-| 26.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |  |
+| ----------------- | ------ | ----- | -------- | ----- |
+| 26.1.2 | ✅ Supported | 🧪 Planned Next | 🧪 Planned Next | — |
+| 26.1.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | — |
+| 26.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | — |
 | 1.21.11 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
 | 1.21.10 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
 | 1.21.9 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
@@ -32,13 +32,11 @@ _The plan is to support the full table._
 ## Hytale
 
 | Hytale Version | Official Launcher |
-|----------------|-------------------|
+| -------------- | ----------------- |
 | TBD / Early Access | 🧪 Planned |
 
 ## Stardew Valley
 
 | Stardew Valley Version | SMAPI |
-|------------------------|-------|
+| ---------------------- | ----- |
 | 1.6.15 | 🧪 Planned |
-| 1.6.14 | 🧪 Planned |
-| 1.6.x | 🧪 Planned |
