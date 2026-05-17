@@ -6,5 +6,6 @@ Future work is planned around keeping game-specific code separated while sharing
 
 ## Pages
 
+- [Where to Download](Where-to-Download)
 - [Supported Versions & Launchers](Supported-Versions-Launchers)
 - [Crafting](Crafting)
