@@ -9,18 +9,18 @@ _The plan is to support the full table._
 | 26.1.2 | ✅ Supported | 🧪 Planned Next | 🧪 Planned Next | — |
 | 26.1.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | — |
 | 26.1 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | — |
-| 1.21.11 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.10 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.9 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.8 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.7 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.6 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.5 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.4 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.3 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
-| 1.21.2 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
+| 1.21.11 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.10 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.9 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.8 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.7 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.6 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.5 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.4 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.3 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
+| 1.21.2 | ✅ Supported | ❌ Not Supported | 🚧 Building | ❌ Not Supported |
 | 1.21.1 | ✅ Supported | ❌ Not Supported | ✅ Supported | 🧪 Experimenting |
-| 1.21 | ✅ Supported | ❌ Not Supported | ⚠️ Untested | ❌ Not Supported |
+| 1.21 | ✅ Supported | ❌ Not Supported | ✅ Supported | ❌ Not Supported |
 | 1.20.6 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20.5 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
 | 1.20.4 | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported | ❌ Not Supported |
