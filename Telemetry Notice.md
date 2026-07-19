@@ -1,5 +1,3 @@
-# Telemetry Notice
-
 Dissolver Enhanced uses optional telemetry to identify mod-specific errors, understand compatibility across supported games and loaders, and guide improvements to the mod.
 
 > **Note:** Telemetry is not required for gameplay, but we strongly recommend leaving it enabled. It helps us find issues sooner, verify fixes across game versions and loaders, and ship improvements with better confidence.
