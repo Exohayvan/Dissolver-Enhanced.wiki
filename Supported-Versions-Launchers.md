@@ -39,4 +39,10 @@ _The plan is to support the full table._
 
 | Stardew Valley Version | SMAPI |
 | ---------------------- | ----- |
+| 1.6.15 | 🧪 Experimenting |
+
+## Palworld
+
+| Palworld Version | Launcher |
+| ---------------------- | ----- |
 | 1.6.15 | 🧪 Planned |
