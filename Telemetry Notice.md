@@ -81,8 +81,8 @@ When disabled, the mod does not initialize the PostHog client, create an install
 
 ## Deletion requests
 
-The current source code has no deletion-request workflow, published private contact channel, or remote deletion routine. It therefore cannot promise a deletion service from the implementation alone.
+Dissolver Enhanced does not currently provide a self-service way to delete telemetry data, but we hope to offer one in the future.
+
+If you need telemetry associated with your installation deleted, please open a GitHub issue titled **Telemetry deletion request**. Include the value from `analytics-instance-id.txt` and no other personal information. We will make a reasonable effort to delete the associated data as soon as possible.
 
 For immediate local control, set `analytics_enabled=false`. You may also remove `analytics-instance-id.txt` to prevent future enabled telemetry from using the prior installation ID. Neither action deletes events that PostHog already received.
-
-Before publishing a deletion process, the project owner should provide a private contact route and document the expected handling period. A deletion request should provide the value from `analytics-instance-id.txt` only through that private route, never in a public GitHub issue.
